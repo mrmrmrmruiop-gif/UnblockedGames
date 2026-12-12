@@ -1,0 +1,164 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #121212;
+  color: #ffffff;
+}
+
+header {
+  background-color: #1e1e24;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #2b2b36;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+header h1 {
+  font-size: 1.6rem;
+  color: #00e5ff;
+}
+
+#searchBar {
+  padding: 10px 15px;
+  width: 280px;
+  border-radius: 6px;
+  border: 1px solid #333;
+  background-color: #121212;
+  color: white;
+  font-size: 1rem;
+}
+
+#searchBar:focus {
+  outline: none;
+  border-color: #00e5ff;
+}
+
+main {
+  padding: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.game-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 25px;
+}
+
+.game-card {
+  background-color: #1e1e24;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border: 1px solid #2b2b36;
+}
+
+.game-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 229, 255, 0.2);
+  border-color: #00e5ff;
+}
+
+.game-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  background-color: #2b2b36;
+}
+
+.game-info {
+  padding: 15px;
+}
+
+.game-info h3 {
+  font-size: 1.1rem;
+  margin-bottom: 5px;
+}
+
+.game-info span {
+  font-size: 0.85rem;
+  color: #aaa;
+  background: #2b2b36;
+  padding: 3px 8px;
+  border-radius: 4px;
+}
+
+/* Modal Styles */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.85);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal.hidden {
+  display: none;
+}
+
+.modal-content {
+  width: 90%;
+  max-width: 1000px;
+  height: 85vh;
+  background: #1e1e24;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #333;
+}
+
+.modal-header {
+  padding: 12px 20px;
+  background: #16161a;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.modal-controls button {
+  background: #2b2b36;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  margin-left: 8px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.modal-controls button:hover {
+  background: #00e5ff;
+  color: #121212;
+}
+
+#closeBtn:hover {
+  background: #ff4757;
+  color: white;
+}
+
+.iframe-container {
+  flex: 1;
+  width: 100%;
+  background: #000;
+}
+
+iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
