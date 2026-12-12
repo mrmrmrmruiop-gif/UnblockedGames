@@ -1,0 +1,23 @@
+[
+  {
+    "id": "2048",
+    "title": "2048",
+    "category": "Puzzle",
+    "thumbnail": "https://wikimedia.org",
+    "iframeUrl": "https://play2048.co"
+  },
+  {
+    "id": "hextris",
+    "title": "Hextris",
+    "category": "Arcade",
+    "thumbnail": "https://hextris.io",
+    "iframeUrl": "https://hextris.io"
+  },
+  {
+    "id": "flappy-bird",
+    "title": "Clumsy Bird",
+    "category": "Arcade",
+    "thumbnail": "https://github.io",
+    "iframeUrl": "https://github.io"
+  }
+]
